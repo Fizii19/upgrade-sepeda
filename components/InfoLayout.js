@@ -12,7 +12,7 @@ export default function InfoLayout({ title, children }) {
         <a href="/tentang">Tentang</a> · <a href="/pernyataan-affiliate">Pernyataan Affiliate</a> · <a href="/kebijakan-privasi">Kebijakan Privasi</a> · <a href="/kontak">Kontak</a>
         <div style={{marginTop:6}}>&copy; 2026 UpgradeSepeda.my.id</div>
       </footer>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .info-hdr{background:#fff;border-bottom:1px solid #e8e8e8;padding:12px 20px}
         .info-logo{text-decoration:none;font-size:17px;font-weight:800;color:#111}
         .info-logo span{color:#16a34a}
@@ -27,7 +27,7 @@ export default function InfoLayout({ title, children }) {
         .info-main .btn{display:inline-block;background:#16a34a;color:#fff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:10px;margin-top:8px}
         .info-footer{text-align:center;padding:20px;font-size:12px;color:#999}
         .info-footer a{color:#16a34a;margin:0 6px;text-decoration:none}
-      `}</style>
+      ` }} />
     </>
   );
 }
